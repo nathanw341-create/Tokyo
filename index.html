@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tokyo</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+.nav-bar-wrapper {
+    background-color: black;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 10px 0;
+}
+
+.nav-link a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 15px;
+    border-radius: 5px;
+    display: inline-block;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.nav-link a:hover {
+    transform: scale(1.1);
+    background-color: rgba(255,255,255,0.1);
+}
+
+.image-header-wrapper {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.image-header-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 20% center;
+    filter: brightness(50%);
+}
+
+.image-description {
+    position: absolute;
+    color: white;
+    font-size: 100px;
+    font-weight: bold;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.image-sub-description {
+    position: absolute;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    top: 65%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.japan-intro {
+    max-width: 800px;
+    margin: 40px auto;
+    font-size: 22px;
+    line-height: 1.6;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.recommendation-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 150px;
+    margin: 50px 0;
+    background-color: black;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.recommendation-wrapper a {
+    text-decoration: none;
+}
+
+.culture-rec-wrapper,
+.food-rec-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.culture-rec img,
+.food-rec img {
+    width: 250px;
+    height: 200px;
+    border-radius: 12px;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.3s;
+}
+
+.culture-rec img:hover,
+.food-rec img:hover {
+    transform: scale(1.05);
+}
+
+.culture-description,
+.food-description {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 20px;
+    color: white;
+}
+</style>
+</head>
+<body>
+<div class="header-wrapper">
+    <div class="nav-bar-wrapper">
+        <div class="nav-bar">
+            <div class="nav-link"><a href="index.html">Home</a></div>
+            <div class="nav-link"><a href="event.html">Events</a></div>
+            <div class="nav-link"><a href="restaurants.html">Restaurants</a></div>
+            <div class="nav-link"><a href="attractions.html">Attractions</a></div>
+            <div class="nav-link"><a href="outdoors.html">Outdoor Activities</a></div>
+            <div class="nav-link"><a href="family.html">Family Activities</a></div>
+            <div class="nav-link"><a href="culture.html">Cultural Highlights</a></div>
+            <div class="nav-link"><a href="contact.html">Contact</a></div>
+        </div>
+    </div>
+
+    <div class="image-header-wrapper">
+        <img src="images/tokyoHeader.jpg" alt="Tokyo City">
+        <div class="image-description">Tokyo</div>
+        <div class="image-sub-description">Old Meets New.</div>
+    </div>
+</div>
+
+<div class="japan-intro">
+    <p>Japan is known for its mix of old traditions and modern technology. It has beautiful temples, fun festivals, and foods like sushi and ramen. Japan is also famous for anime, video games, high-speed trains, Mount Fuji, cherry blossoms, and sports like judo and sumo.</p>
+</div>
+
+<div class="recommendation-wrapper">
+    <a href="culture.html">
+        <div class="culture-rec-wrapper">
+            <div class="culture-rec">
+                <img src="images/japantemple.jpeg" alt="Japanese Temple">
+            </div>
+            <div class="culture-description">Explore the city's culture!</div>
+        </div>
+    </a>
+
+    <a href="restaurants.html">
+        <div class="food-rec-wrapper">
+            
+            <div class="food-rec">
+                <img src="images/japanfood.jpg" alt="Japanese Food">
+            </div>
+            <div class="food-description">Explore the city's restaurants!</div>
+        </div>
+    </a>
+</div>
+</body>
+</html>

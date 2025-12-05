@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Nav Bar</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+.nav-bar-wrapper {
+    background-color: black;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 10px 0;
+}
+
+.nav-link a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 15px;
+    border-radius: 5px;
+    display: inline-block;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.nav-link a:hover {
+    transform: scale(1.1);
+    background-color: rgba(255,255,255,0.1);
+}
+
+.top-culture-wrapper {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.top-culture-title p {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.top-culture-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.top-culture-section p {
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.culture-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #222;
+    padding: 20px;
+    border-radius: 10px;
+    height: 500px;
+    width: 100%;
+    gap: 20px;
+}
+
+.culture-description {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    padding: 10px;
+}
+
+.culture-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+</style>
+</head>
+<body>
+<div class="header-wrapper">
+    <div class="nav-bar-wrapper">
+        <div class="nav-bar">
+            <div class="nav-link"><a href="index.html">Home</a></div>
+            <div class="nav-link"><a href="event.html">Events</a></div>
+            <div class="nav-link"><a href="restaurants.html">Restaurants</a></div>
+            <div class="nav-link"><a href="attractions.html">Attractions</a></div>
+            <div class="nav-link"><a href="outdoors.html">Outdoor Activities</a></div>
+            <div class="nav-link"><a href="family.html">Family Activities</a></div>
+            <div class="nav-link"><a href="culture.html">Cultural Highlights</a></div>
+            <div class="nav-link"><a href="contact.html">Contact</a></div>
+        </div>
+    </div>
+</div>
+
+<div class="top-culture-wrapper">
+    <div class="top-culture-title">
+        <p>Top 3 Cultural Highlights in Tokyo</p>
+    </div>
+
+    <div class="top-culture-section">
+        <p>Edo-Tokyo Museum</p>
+        <div class="culture-card">
+            <div class="culture-description">
+                <p>The Edo-Tokyo Museum showcases Tokyo's history and culture from the Edo period to modern times, with life-size exhibits and interactive displays.</p>
+            </div>
+
+            <div class="culture-image">
+                <img src="images/edotokyomuseum.jpg" alt="Edo-Tokyo Museum">
+            </div>
+        </div>
+    </div>
+
+    <div class="top-culture-section">
+        <p>National Museum of Modern Art</p>
+        <div class="culture-card">
+            <div class="culture-description">
+                <p>This museum features contemporary Japanese art, including paintings, sculptures, and installations, providing insight into Japan’s modern artistic movements.</p>
+            </div>
+
+            <div class="culture-image">
+                <img src="images/modernartmuseum.jpg" alt="National Museum of Modern Art">
+            </div>
+        </div>
+    </div>
+
+    <div class="top-culture-section">
+        <p>Kabuki-za Theatre</p>
+        <div class="culture-card">
+            <div class="culture-description">
+                <p>Kabuki-za Theatre is the main theater for traditional Kabuki performances in Tokyo. Visitors can experience classical Japanese drama with elaborate costumes and makeup.</p>
+            </div>
+
+            <div class="culture-image">
+                <img src="images/kabuki theatre.jpg" alt="Kabuki-za Theatre">
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
